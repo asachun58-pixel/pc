@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#cfe9f8">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <script>
 /* ▼▼▼ 設定：変更するのは基本的にここだけです ▼▼▼ */
 const SETTINGS = {
@@ -37,12 +37,11 @@ const SETTINGS = {
 </script>
 <style>
 :root{--ink:#1d2c3f;--sub:#56687c;--sky:#8cc8ea;--deep:#2b7cae;--mist:#eef7fd;--silver:#d5dde5;--white:#fff;
---serif:"Shippori Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif;
 --sans:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans CJK JP",sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:2;font-size:16px;overflow-x:hidden;line-break:strict;padding-bottom:92px}
-h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.55;text-wrap:balance;word-break:auto-phrase}
+h1,h2,h3{font-family:var(--sans);font-weight:700;line-height:1.55;text-wrap:balance;word-break:auto-phrase}
 h2{font-size:clamp(1.5rem,6.4vw,2.1rem);margin-bottom:28px}
 h3{font-size:1.15rem;margin:44px 0 12px}
 p{margin-bottom:1.4em;word-break:auto-phrase}
@@ -54,21 +53,21 @@ section{padding:80px 0}
 .name{font-weight:700;color:var(--deep);margin-bottom:14px;font-size:1rem}
 h1{font-size:clamp(1.85rem,8.4vw,3.1rem);letter-spacing:.02em}
 .laptop{display:block;width:min(100%,540px);height:auto;margin:20px auto 8px}
-.go{font-family:var(--serif);font-size:clamp(1.2rem,5.6vw,1.6rem);font-weight:700;margin-bottom:8px}
+.go{font-family:var(--sans);font-size:clamp(1.2rem,5.6vw,1.6rem);font-weight:700;margin-bottom:8px}
 .days{color:var(--sub);font-weight:500;margin-bottom:0}
 
 .soft{background:var(--mist)}
-.quote{font-family:var(--serif);font-size:1.25rem;line-height:1.9;margin:36px 0;padding:28px 0;border-block:1px solid var(--silver);text-align:center}
+.quote{font-family:var(--sans);font-size:1.25rem;line-height:1.9;margin:36px 0;padding:28px 0;border-block:1px solid var(--silver);text-align:center}
 .list{list-style:none;margin:0 0 1.6em}
 .list li{padding:14px 0 14px 28px;position:relative;border-bottom:1px solid var(--silver);line-height:1.8}
 .list li::before{content:"";position:absolute;left:2px;top:22px;width:13px;height:13px;border-radius:4px;background:var(--sky)}
 
 .challenge{background:linear-gradient(175deg,#173454,#225d88);color:#fff}
-.challenge .voice{font-family:var(--serif);font-size:1.15rem;margin:8px 0 2em}
+.challenge .voice{font-family:var(--sans);font-size:1.15rem;margin:8px 0 2em}
 .challenge .voice span{display:block;width:fit-content;background:rgba(255,255,255,.12);border-radius:18px 18px 18px 4px;padding:10px 18px;margin-bottom:10px}
-.challenge .list li{border-color:rgba(255,255,255,.22);font-family:var(--serif);font-size:1.08rem}
+.challenge .list li{border-color:rgba(255,255,255,.22);font-family:var(--sans);font-size:1.08rem}
 
-.amount{font-family:var(--serif);font-size:clamp(2.6rem,14vw,4rem);line-height:1.2;font-variant-numeric:tabular-nums}
+.amount{font-family:var(--sans);font-size:clamp(2.6rem,14vw,4rem);line-height:1.2;font-variant-numeric:tabular-nums}
 .amount small{font-size:.4em;margin-left:4px}
 .goal{color:var(--sub);margin-bottom:18px}
 .bar{height:16px;background:#e5ecf2;border-radius:99px;overflow:hidden}
@@ -102,12 +101,20 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
 
 .report{border:2px dashed var(--silver);border-radius:16px;padding:22px}
 .final{background:linear-gradient(180deg,#fff,#dff1fb);text-align:center;padding-bottom:40px}
-.thanks{font-family:var(--serif);font-size:1.3rem;font-weight:700;margin:40px 0}
+.thanks{font-family:var(--sans);font-size:1.3rem;font-weight:700;margin:40px 0}
 .legal{text-align:left;font-size:.85rem;line-height:1.9;background:#fff;border:1px solid var(--silver);border-radius:12px;padding:18px;margin-top:32px}
 
 .dock{position:fixed;left:0;right:0;bottom:0;padding:10px 20px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);border-top:1px solid var(--silver);z-index:5}
 .dock .btn{max-width:30rem;margin:0 auto}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar i,.keys i{transition:none}}
+.intro{padding:40px 0 56px;text-align:center}
+.intro>.in p{line-break:strict}
+summary{list-style:none;cursor:pointer;max-width:34rem;margin:8px auto 0;padding:0 24px}
+summary::-webkit-details-marker{display:none}
+summary .btn{margin:0}
+details[open] summary{margin-bottom:24px}
+.part{padding:40px 0;text-align:left}
+.part h2{text-align:left}
 </style>
 </head>
 <body>
@@ -130,7 +137,7 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
     <rect x="62" y="24" width="276" height="178" fill="url(#screen)"/>
     <path d="M62 170Q130 128 210 160T338 140V202H62Z" fill="#fff" opacity=".5"/>
     <path d="M62 188Q150 156 232 184T338 172V202H62Z" fill="#fff" opacity=".75"/>
-    <text x="200" y="128" text-anchor="middle" font-family="'Shippori Mincho',serif" font-size="82" font-weight="700" fill="#fff">34</text>
+    <text x="200" y="128" text-anchor="middle" font-family="'Zen Kaku Gothic New',sans-serif" font-size="82" font-weight="700" fill="#fff">34</text>
     <text x="200" y="152" text-anchor="middle" font-family="'Zen Kaku Gothic New',sans-serif" font-size="13" font-weight="700" fill="#173454">happy birthday, 1.10</text>
    </g>
    <path d="M20 214H380L396 232Q396 238 386 239H14Q4 238 4 232Z" fill="url(#body)"/>
@@ -143,8 +150,15 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
 </header>
 
 <main>
-<section>
+<section class="intro">
  <div class="in">
+  <p>突然パソコンが壊れてしまいました。<br>どうせ買い替えるなら、みんなからの誕生日プレゼントとして迎えたい！</p>
+  <p>これは、応援を素直に受け取って、自分の枠を広げる34歳の挑戦です。<br>いただいた気持ちは、仕事を通して返していきます。</p>
+  <p>参加は自由。見守ってくださるだけでも大歓迎です。</p>
+ </div>
+ <details id="more">
+  <summary><span class="btn line">ちゃみの挑戦の全貌を見る</span></summary>
+<div class="part"><div class="in">
   <h2><span class="nb">きっかけは、</span><span class="nb">突然のパソコンの故障。</span></h2>
   <p>実は今回、突然パソコンが壊れてしまったことがきっかけでした。</p>
   <p>仕事をするうえで欠かせない相棒だから、買い替えが必要になった。</p>
@@ -161,11 +175,8 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
   <p>何気ない日常の仕事の時間が、誰かの応援によって特別な時間になる。</p>
   <p>そして、その感謝を仕事や発信、これから出会う人たちへの価値として返していきたい。</p>
   <p>34歳からの新しい相棒を、みんなと一緒に迎えられたら嬉しいです。</p>
- </div>
-</section>
-
-<section class="challenge">
- <div class="in">
+ </div></div>
+<div class="part challenge"><div class="in">
   <h2><span class="nb">私にとっての、</span><span class="nb">もう一つの挑戦</span></h2>
   <p>それは、人からの応援を「お金」という形で受け取ること。</p>
   <p>これまで、誰かからプレゼントをいただくときは、形ある「もの」として受け取ることが多かったと思います。</p>
@@ -183,9 +194,17 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
   <p>応援してもらうことを当たり前にせず、一つひとつの気持ちに感謝する。</p>
   <p>そして、受け取った応援を自分の仕事や活動を通して、さらに大きな価値に変えていく。</p>
   <p>今回の企画を通して、そんな自分に成長したいと思っています。</p>
- </div>
+ </div></div>
+<div class="part"><div class="in">
+  <h2><span class="nb">34歳からの</span><span class="nb">新しい挑戦。</span></h2>
+  <p>「応援する」という形で、誰かの新しい挑戦に参加してもらえること。</p>
+  <p>そして、誰かの応援を素直に受け取り、その気持ちを力に変えていくこと。</p>
+  <p>今回の企画は、私にとってパソコンの買い替え以上の意味があります。</p>
+  <p>みんなからいただいた応援を、毎日の仕事の中で思い出しながら、大切に使っていきます。</p>
+  <p>もちろん、参加は自由です。見守ってくださるだけでも大歓迎！</p>
+  <button class="btn line" type="button" id="close">閉じる</button></div></div>
+ </details>
 </section>
-
 <section id="progress">
  <div class="in">
   <h2>いま届いている応援</h2>
@@ -201,7 +220,6 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
   <p class="cap">46個のキーが、応援1口ごとにひとつ灯ります。<span id="updated"></span></p>
  </div>
 </section>
-
 <section class="soft">
  <div class="in">
   <h2>迎えたい相棒</h2>
@@ -215,7 +233,6 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
   <p class="note">実際の購入金額は、購入後にこのページで報告します。イラストはイメージです。本企画はApple社とは関係ありません。</p>
  </div>
 </section>
-
 <section id="join">
  <div class="in">
   <h2>参加方法</h2>
@@ -239,7 +256,6 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
   </div>
  </div>
 </section>
-
 <section class="soft">
  <div class="in">
   <h2><span class="nb">目標を超えて</span><span class="nb">応援いただいた場合</span></h2>
@@ -258,15 +274,8 @@ ol li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bo
   </div>
  </div>
 </section>
-
 <section class="final">
  <div class="in">
-  <h2><span class="nb">34歳からの</span><span class="nb">新しい挑戦。</span></h2>
-  <p>「応援する」という形で、誰かの新しい挑戦に参加してもらえること。</p>
-  <p>そして、誰かの応援を素直に受け取り、その気持ちを力に変えていくこと。</p>
-  <p>今回の企画は、私にとってパソコンの買い替え以上の意味があります。</p>
-  <p>みんなからいただいた応援を、毎日の仕事の中で思い出しながら、大切に使っていきます。</p>
-  <p>もちろん、参加は自由です。<br>見守ってくださるだけでも大歓迎！</p>
   <p class="thanks">応援してくださる皆さん、<br>本当にありがとうございます。</p>
   <p class="note">ちゃみ</p>
   <p class="legal">本企画は任意の誕生日プレゼント・応援企画です。商品購入や投資、出資の募集ではありません。参加は自由であり、金銭的なリターンや特典をお約束するものではありません。</p>
@@ -330,6 +339,8 @@ $("copy").addEventListener("click",async e=>{
   catch(_){prompt("下の文をコピーしてください",t)}
 });
 
+$("close").addEventListener("click",()=>{$("more").open=false;$("more").scrollIntoView()});
+$("more").addEventListener("toggle",()=>{$("more").querySelector("summary .btn").textContent=$("more").open?"閉じる":"ちゃみの挑戦の全貌を見る"});
 render();
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){seen=true;render();o.disconnect()}},{threshold:.3}).observe($("bar").parentNode);
 
